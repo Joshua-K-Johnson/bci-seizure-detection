@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+*.ipynb_checkpoints
+
+# data (important)
+data/
+
+# large files
+*.edf
+*.seizures
+
+# VSCode
+.vscode/
